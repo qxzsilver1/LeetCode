@@ -26,5 +26,3 @@ class Solution:
                 stack.append(node.right)
         
         return res
-
-        return res
