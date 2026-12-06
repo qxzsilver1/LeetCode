@@ -52,7 +52,7 @@ class PeekingIterator:
             return to_return
         
         if not self._iterator.hasNext():
-            StopIteration()
+            raise StopIteration()
         
         return self._iterator.next()
         
