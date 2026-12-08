@@ -29,5 +29,3 @@ class Solution:
                 res = i
         
         return res
-        
-        return res
