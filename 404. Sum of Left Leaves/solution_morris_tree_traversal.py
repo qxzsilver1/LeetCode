@@ -31,5 +31,3 @@ class Solution:
                     curr = curr.right
         
         return res
-        
-        return dfs(root, False)
