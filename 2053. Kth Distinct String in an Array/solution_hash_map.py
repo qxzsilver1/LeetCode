@@ -1,0 +1,16 @@
+class Solution:
+    def kthDistinct(self, arr: list[str], k: int) -> str:
+        
+        cnt = defaultdict(int)
+
+        for s in arr:
+            cnt[s] += 1
+        
+        for s in arr:
+            if cnt[s] == 1:
+                k -= 1
+            
+            if k == 0:
+                return s
+        
+        return ''
